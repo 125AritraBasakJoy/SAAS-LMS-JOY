@@ -3,10 +3,10 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "dev": "ng serve --host 0.0.0.0 --port 3000",
+    "dev": "ng serve",
     "start": "node server.ts",
     "build": "ng build",
-    "lint": "ng build"
+    "lint": "tsc --noEmit"
   },
   "dependencies": {
     "@angular/animations": "^21.0.0",
